@@ -17,6 +17,7 @@ A curated list of awesome resources, libraries, tools, and more related to [Olla
     - [Web](#web)
     - [Mac](#mac)
     - [VisualCode Extensions](#visualcode-extensions)
+    - [Windows](#windows)
   - [Libraries](#libraries)
   - [Frameworks](#frameworks)
   - [Community](#community)
@@ -73,6 +74,10 @@ A collection of tools that can help you work with Ollama more effectively:
 ### VisualCode Extensions
 
 - [Ollama Modelfile](https://marketplace.visualstudio.com/items?itemName=technovangelist.ollamamodelfile) Language extension for Ollama Modelfiles
+
+### Windows
+
+- [windows11-ollama-hardware-fit-checker](https://github.com/smitht365247-web/windows11-ollama-hardware-fit-checker) - Zero-dependency Windows 10/11 PowerShell 5.1 utility that checks 64-bit VRAM, available RAM, `OLLAMA_MODELS` free space, and `localhost:11434` status to recommend fitting GGUF quantizations (MIT).
 
 ## Libraries
 
