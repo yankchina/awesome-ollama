@@ -60,6 +60,7 @@ For those new to Ollama, we recommend the following resources to get started:
 
 A collection of tools that can help you work with Ollama more effectively:
 
+- [Ollama-Turbo-RTX](https://github.com/Masterm3u/Ollama-Turbo-RTX) - 1-click Windows RTX optimizer and benchmark tool for Ollama (enables Flash Attention + Q8 KV cache, +29% speed and -50% VRAM).
 
 ### Web
 
